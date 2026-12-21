@@ -1,10 +1,10 @@
-# Game Design Portfolio (`LRDdungeonMaster88.github.io`)
+# Daniel Miranda — Portfolio (`LRDdungeonMaster88.github.io`)
 
-Portfolio website for **TECH 190**, hosted for free with **GitHub Pages**.
+Portfolio website for **TECH 190**, hosted on **GitHub Pages**.
 
 ## Pages
-- `index.html` — Home / About You, Academic & Career Goals, Tools & Skills, Contact Links
-- `2d-games.html` — 2D game showcase template (Itch.io links, file size, controls, 3 screenshots, GDD summary/PDF, walkthrough video)
-- `3d-games.html` — 3D games and level design slots
-- `board-games.html` — Tabletop / board game prototype slot
-- `other-work.html` — Programming, art, animation, writing, audio, and future portfolio plan
+- `index.html` — About Me, Academic & Career Goals, Tools & Skills, and Contact Links
+- `2d-games.html` — 2D Games (TECH 190)
+- `3d-games.html` — 3D Games
+- `board-games.html` — Board Games
+- `other-work.html` — Other Work
