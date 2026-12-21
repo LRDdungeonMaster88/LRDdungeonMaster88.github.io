@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2D Games | Game Design Portfolio</title>
+    <meta
+      name="description"
+      content="2D games created in TECH 190 with playable Itch.io links, screenshots, design documentation, and walkthrough videos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">GD</span>
+          <span>LRDdungeonMaster88</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          Menu
+        </button>
+        <ul id="site-nav" class="nav-links">
+          <li><a href="index.html">About</a></li>
+          <li><a href="2d-games.html">2D Games</a></li>
+          <li><a href="3d-games.html">3D Games</a></li>
+          <li><a href="board-games.html">Board Games</a></li>
+          <li><a href="other-work.html">Other Work</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <div class="page-header">
+        <div class="container">
+          <div class="hero-eyebrow" style="margin-bottom: 0.9rem">TECH 190 Coursework</div>
+          <h1>2D Games</h1>
+          <p>
+            Playable 2D games built this semester in <strong>Unity 6.7 LTS</strong>. Each project
+            entry includes links to the final and draft builds, play instructions, at least three
+            screenshots, design documentation, and a walkthrough video.
+          </p>
+        </div>
+      </div>
+
+      <section class="section" style="padding-top: 0">
+        <div class="container">
+          <article class="project-card">
+            <div class="project-head">
+              <div>
+                <h2>[Game Title 1]</h2>
+                <div class="project-meta">
+                  <span class="badge badge-accent">Unity 6.7 LTS (WebGL)</span>
+                  <span class="badge badge-warn">Template &bull; In Progress</span>
+                  <span class="badge">Solo / Team Role: [Your Role]</span>
+                </div>
+              </div>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm btn-disabled" href="#" aria-disabled="true">
+                  Play on Itch.io (Final)
+                </a>
+                <a class="btn btn-secondary btn-sm btn-disabled" href="#" aria-disabled="true">
+                  Draft Version Link
+                </a>
+              </div>
+            </div>
+
+            <div class="meta-table">
+              <div class="meta-item">
+                <span>Platform &amp; Format</span>
+                <strong>Browser (Unity Web Build)</strong>
+              </div>
+              <div class="meta-item">
+                <span>Download / Build Size</span>
+                <strong>[e.g., 18 MB WebGL / N/A]</strong>
+              </div>
+              <div class="meta-item">
+                <span>Controls</span>
+                <strong>[e.g., WASD / Arrows to move, Space to jump]</strong>
+              </div>
+              <div class="meta-item">
+                <span>Software Required</span>
+                <strong>None (runs in web browser)</strong>
+              </div>
+            </div>
+
+            <div class="project-block">
+              <h3>Screenshots (Click to Enlarge)</h3>
+              <div class="shot-grid">
+                <button
+                  type="button"
+                  class="shot-btn"
+                  data-lightbox
+                  data-src="assets/img/placeholder-shot-1.svg"
+                  data-caption="[Game Title 1] — Gameplay view placeholder (add caption describing level or action)."
+                >
+                  <img
+                    src="assets/img/placeholder-shot-1.svg"
+                    alt="Placeholder for gameplay screenshot 1"
+                  />
+                  <span class="shot-caption">Shot 1: Core gameplay view</span>
+                </button>
+                <button
+                  type="button"
+                  class="shot-btn"
+                  data-lightbox
+                  data-src="assets/img/placeholder-shot-2.svg"
+                  data-caption="[Game Title 1] — Level layout / UI view placeholder."
+                >
+                  <img
+                    src="assets/img/placeholder-shot-2.svg"
+                    alt="Placeholder for gameplay screenshot 2"
+                  />
+                  <span class="shot-caption">Shot 2: Level layout &amp; HUD</span>
+                </button>
+                <button
+                  type="button"
+                  class="shot-btn"
+                  data-lightbox
+                  data-src="assets/img/placeholder-shot-3.svg"
+                  data-caption="[Game Title 1] — Key mechanic, trigger, or obstacle highlight placeholder."
+                >
+                  <img
+                    src="assets/img/placeholder-shot-3.svg"
+                    alt="Placeholder for gameplay screenshot 3"
+                  />
+                  <span class="shot-caption">Shot 3: Key mechanic / highlight</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-block">
+              <h3>Game Description &amp; Design Process</h3>
+              <div class="grid-2">
+                <div>
+                  <p style="margin-top: 0">
+                    <strong>Overview:</strong> [Summarize the premise, player goal, and what makes
+                    each level interesting—pulled concisely from your GDD.]
+                  </p>
+                  <p>
+                    <strong>How to Play:</strong> [Step-by-step instructions: how to start the game
+                    in the browser, objective, win/lose conditions, and required controls.]
+                  </p>
+                  <p style="margin-bottom: 0">
+                    <strong>Key Mechanics &amp; Triggers:</strong> [Briefly explain any special
+                    level design features, puzzles, switches, or triggers you built.]
+                  </p>
+                </div>
+                <div>
+                  <p style="margin-top: 0">
+                    <strong>Tools &amp; Assets:</strong> [List software used (e.g., Unity 6.7 LTS,
+                    C#, Photoshop/Aseprite) and clearly credit any external sprites, audio, or fonts
+                    with sources/licenses.]
+                  </p>
+                  <p>
+                    <strong>Changes from Initial Design:</strong> [Briefly note anything that
+                    changed from your original GDD/map and why you made those adjustments.]
+                  </p>
+                  <p style="margin-bottom: 0">
+                    <strong>What I Learned:</strong> [Short reflection on what went well, a bug or
+                    challenge you solved, and what you would improve next.]
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-block">
+              <h3>Documentation (GDD, Maps &amp; Flowcharts)</h3>
+              <div class="doc-row">
+                <button
+                  type="button"
+                  class="shot-btn"
+                  data-lightbox
+                  data-src="assets/img/placeholder-doc.svg"
+                  data-caption="Game Design Document / Level Flowchart thumbnail preview."
+                >
+                  <img
+                    src="assets/img/placeholder-doc.svg"
+                    alt="Thumbnail placeholder for game design document and flowchart"
+                  />
+                </button>
+                <div>
+                  <p style="margin-top: 0; color: var(--text-muted)">
+                    [Add a brief 2&ndash;3 sentence summary of your Game Design Document, map, or
+                    flowchart so visitors can understand your plan at a glance without scrolling
+                    through large documents.]
+                  </p>
+                  <div class="project-links">
+                    <a class="btn btn-secondary btn-sm btn-disabled" href="#" aria-disabled="true">
+                      Open GDD (PDF)
+                    </a>
+                    <a class="btn btn-secondary btn-sm btn-disabled" href="#" aria-disabled="true">
+                      Level Map / Flowchart
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-block">
+              <h3>Walkthrough Video</h3>
+              <div class="video-frame">
+                <div class="video-placeholder">
+                  <span class="badge badge-accent">16:9 Video Embed Ready</span>
+                  <h4 style="margin: 0.7rem 0 0">YouTube / Vimeo Walkthrough Embed</h4>
+                  <p>
+                    Replace this box with an embedded video iframe once your playthrough is uploaded.
+                    Remember to include a <strong>title/credit screen</strong>, your
+                    <strong>portfolio URL</strong>, and citations for any music or audio used.
+                  </p>
+                </div>
+              </div>
+              <p class="note-box" style="margin: 0.8rem 0 0">
+                <strong>Audio / Asset Citation:</strong> [List background music, sound effect
+                creators, and licenses used in your video and game.]
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head" style="border-bottom: 0; margin-bottom: 0; padding-bottom: 0">
+              <div>
+                <h2>[Game Title 2 &mdash; Upcoming]</h2>
+                <p style="margin: 0; color: var(--text-muted)">
+                  Duplicate the card template above in <code>2d-games.html</code> when you are ready
+                  to showcase additional games from this semester.
+                </p>
+              </div>
+              <span class="badge">Coming Soon</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; 2026 [Your Name] &bull; Hosted on GitHub Pages</span>
+        <div class="footer-links">
+          <a href="index.html">About</a>
+          <a href="2d-games.html">2D Games</a>
+          <a href="3d-games.html">3D Games</a>
+          <a href="board-games.html">Board Games</a>
+          <a href="other-work.html">Other Work</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

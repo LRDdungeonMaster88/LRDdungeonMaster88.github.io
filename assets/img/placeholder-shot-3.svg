@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172536"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#34d399" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect x="44" y="44" width="1192" height="632" rx="18" fill="none" stroke="#34d399" stroke-opacity="0.28" stroke-dasharray="10 8" stroke-width="2"/>
+  <circle cx="640" cy="316" r="46" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45" stroke-width="2"/>
+  <polygon points="628,298 628,334 658,316" fill="#34d399" fill-opacity="0.8"/>
+  <text x="640" y="405" text-anchor="middle" fill="#e6edf7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">Screenshot Placeholder 3</text>
+  <text x="640" y="444" text-anchor="middle" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20">Replace with a key mechanic or highlight view (1280 × 720 recommended)</text>
+</svg>
