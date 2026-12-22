@@ -6,13 +6,7 @@
     <title>Other Work | Daniel Miranda</title>
     <meta
       name="description"
-      content="Group projects and programming work by Daniel Miranda and 100% Academics."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
-      rel="stylesheet"
+      content="Playable Three.js browser games and personal projects built outside of TECH 190 by Daniel Miranda."
     />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
@@ -20,7 +14,7 @@
     <header class="site-header">
       <div class="container nav-inner">
         <a class="brand" href="index.html">
-          <span class="brand-mark" aria-hidden="true">DM</span>
+          <img class="brand-avatar" src="assets/img/profile.jpg" alt="Daniel Miranda profile picture" />
           <span>Daniel Miranda</span>
         </a>
         <button
@@ -35,9 +29,8 @@
         <ul id="site-nav" class="nav-links">
           <li><a href="index.html">About</a></li>
           <li><a href="2d-games.html">2D Games</a></li>
-          <li><a href="3d-games.html">3D Games</a></li>
-          <li><a href="board-games.html">Board Games</a></li>
           <li><a href="other-work.html">Other Work</a></li>
+          <li><a href="100-academics.html">100% Academics</a></li>
         </ul>
       </div>
     </header>
@@ -45,136 +38,26 @@
     <main>
       <div class="page-header">
         <div class="container">
+          <div class="hero-eyebrow" style="margin-bottom: 0.65rem">Solo Projects &amp; Web Builds</div>
           <h1>Other Work</h1>
-          <p>Projects built outside of TECH 190, including group work with 100% Academics.</p>
+          <p>
+            Playable Three.js browser games and personal projects built outside of TECH 190. For
+            group projects, visit the <a href="100-academics.html">100% Academics</a> tab.
+          </p>
         </div>
       </div>
 
       <section class="section" style="padding-top: 0">
         <div class="container">
-          <article class="card" style="margin-bottom: 1.75rem">
-            <div class="project-head" style="margin-bottom: 0; padding-bottom: 0; border-bottom: 0">
-              <div>
-                <h2 style="margin-bottom: 0.45rem">100% Academics</h2>
-                <p style="margin: 0; color: var(--text-muted); max-width: 64ch">
-                  This is the GitHub group where my friends and I team up to build coding projects,
-                  data models, and sometimes games. Check out our page and give us a follow on
-                  GitHub to keep up with what we make next.
-                </p>
-              </div>
-              <a
-                class="btn btn-primary btn-sm"
-                href="https://github.com/100-Academics"
-                target="_blank"
-                rel="noopener"
-              >
-                Follow 100-Academics on GitHub &rarr;
-              </a>
-            </div>
-          </article>
-
-          <div class="section-header">
-            <h2>Selected Projects</h2>
-          </div>
-
-          <div class="grid-3">
-            <article class="card card-link">
-              <div class="project-meta" style="margin-bottom: 0.7rem">
-                <span class="badge badge-accent">Python</span>
-                <span class="badge">Sports Modeling</span>
-              </div>
-              <h3>BANG_BANG</h3>
-              <p>
-                A walk-forward NBA projection model that forecasts team wins and player stats
-                (PTS, REB, AST, STL, BLK) for 1-month to full-season windows. It blends ELO and
-                Net Rating team models with minute-weighted player projections, pulls data from
-                <code>nba_api</code>, and builds a standalone HTML projection board. Tested on the
-                2025&ndash;26 holdout season, the team blend reached 68.1% straight-up accuracy.
-              </p>
-              <div class="project-links">
-                <a
-                  class="btn btn-secondary btn-sm"
-                  href="https://github.com/100-Academics/BANG_BANG"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View Repo &rarr;
-                </a>
-              </div>
-            </article>
-
-            <article class="card card-link">
-              <div class="project-meta" style="margin-bottom: 0.7rem">
-                <span class="badge badge-accent">TypeScript</span>
-                <span class="badge badge-success">Playable</span>
-              </div>
-              <h3>meet-the-ottomans</h3>
-              <p>
-                An AP World History browser game where you play as Bob Jefferson, the last
-                descendant of Sultan Suleiman the Magnificent, traveling back in time to change the
-                past for the Ottoman Empire. It features 21 historical battles and bosses across 7
-                time periods, basic enemy AI, combat, and hidden timeline secrets.
-              </p>
-              <div class="project-links">
-                <a
-                  class="btn btn-primary btn-sm"
-                  href="https://100-academics.github.io/meet-the-ottomans/"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  Play Game
-                </a>
-                <a
-                  class="btn btn-secondary btn-sm"
-                  href="https://github.com/100-Academics/meet-the-ottomans"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View Repo &rarr;
-                </a>
-              </div>
-            </article>
-
-            <article class="card card-link">
-              <div class="project-meta" style="margin-bottom: 0.7rem">
-                <span class="badge badge-accent">Python</span>
-                <span class="badge">Data Science</span>
-              </div>
-              <h3>Winning-NFL-Fantasy-Model</h3>
-              <p>
-                A weekly NFL fantasy football projection model (ESPN Standard, non-PPR) built on
-                nflverse data. It predicts passing, rushing, and receiving stats with p10&ndash;p90
-                uncertainty bands using leak-free trailing features and
-                <code>HistGradientBoostingRegressor</code> models, ranks D/ST by opponent implied
-                points, and logs live pre-kickoff predictions against FantasyPros consensus rankings.
-              </p>
-              <div class="project-links">
-                <a
-                  class="btn btn-secondary btn-sm"
-                  href="https://github.com/100-Academics/Winning-NFL-Fantasy-Model"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View Repo &rarr;
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <div class="section-header" style="margin-top: 2.5rem">
-            <h2>3D Browser Games</h2>
-            <p>Playable Three.js web games built outside of TECH 190.</p>
-          </div>
-
           <div class="grid-2">
-            <article class="card card-link">
-              <div class="project-meta" style="margin-bottom: 0.7rem">
+            <article class="card card-flex">
+              <div class="project-meta">
                 <span class="badge badge-accent">Three.js</span>
                 <span class="badge badge-success">Playable</span>
                 <span class="badge">3D FPS</span>
               </div>
-              <h3>SUNFALL</h3>
-              <p>
+              <h2 style="font-size: 1.25rem; margin-bottom: 0.5rem">SUNFALL</h2>
+              <p style="margin-top: 0; color: var(--text-muted); font-size: 0.93rem">
                 A first-person saber and Force action-platformer across five handcrafted levels in a
                 ruined desert citadel. Features three switchable lightsaber stances (Single, Double,
                 and Crossguard), blaster-bolt deflection parries, Force Push/Pull physics, Saber
@@ -196,19 +79,19 @@
                   target="_blank"
                   rel="noopener"
                 >
-                  View Repo &rarr;
+                  View Repo
                 </a>
               </div>
             </article>
 
-            <article class="card card-link">
-              <div class="project-meta" style="margin-bottom: 0.7rem">
+            <article class="card card-flex">
+              <div class="project-meta">
                 <span class="badge badge-accent">Three.js</span>
                 <span class="badge badge-success">Playable</span>
-                <span class="badge">3D Action RPG</span>
+                <span class="badge">Action RPG</span>
               </div>
-              <h3>IRON &amp; ASH</h3>
-              <p>
+              <h2 style="font-size: 1.25rem; margin-bottom: 0.5rem">IRON &amp; ASH</h2>
+              <p style="margin-top: 0; color: var(--text-muted); font-size: 0.93rem">
                 A dark-fantasy Souls-lite 3D dungeon crawler across five floors with stamina-gated
                 combat, a 3-hit sword combo, shield parry ripostes, shove knockbacks into spike
                 traps and oil kegs, relic upgrades between floors, and two bosses culminating with
@@ -229,19 +112,19 @@
                   target="_blank"
                   rel="noopener"
                 >
-                  View Repo &rarr;
+                  View Repo
                 </a>
               </div>
             </article>
 
-            <article class="card card-link">
-              <div class="project-meta" style="margin-bottom: 0.7rem">
+            <article class="card card-flex">
+              <div class="project-meta">
                 <span class="badge badge-accent">Three.js</span>
                 <span class="badge badge-success">Playable</span>
                 <span class="badge">3D Racer</span>
               </div>
-              <h3>REDLINE // CANYON</h3>
-              <p>
+              <h2 style="font-size: 1.25rem; margin-bottom: 0.5rem">REDLINE // CANYON</h2>
+              <p style="margin-top: 0; color: var(--text-muted); font-size: 0.93rem">
                 A desert-industrial 3D hover-sprint racer with five unlockable sectors, medal
                 targets, and an endless proving loop. Thread moving blast gates, slamming pistons,
                 and rotating turbine spinners while chaining near-miss heat multipliers and hitting
@@ -262,19 +145,19 @@
                   target="_blank"
                   rel="noopener"
                 >
-                  View Repo &rarr;
+                  View Repo
                 </a>
               </div>
             </article>
 
-            <article class="card card-link">
-              <div class="project-meta" style="margin-bottom: 0.7rem">
+            <article class="card card-flex">
+              <div class="project-meta">
                 <span class="badge badge-accent">Three.js + cannon-es</span>
                 <span class="badge badge-success">Playable</span>
                 <span class="badge">3D Physics</span>
               </div>
-              <h3>SIEGEWORK</h3>
-              <p>
+              <h2 style="font-size: 1.25rem; margin-bottom: 0.5rem">SIEGEWORK</h2>
+              <p style="margin-top: 0; color: var(--text-muted); font-size: 0.93rem">
                 A golden-hour 3D physics castle demolition game featuring eight fortified island
                 keeps, real crosswind drift, chain-reaction powder kegs, four ordnance types
                 (including mid-air splitting Cluster shots), a Follow-Cam, and an unlimited Sandbox
@@ -295,7 +178,7 @@
                   target="_blank"
                   rel="noopener"
                 >
-                  View Repo &rarr;
+                  View Repo
                 </a>
               </div>
             </article>
@@ -310,9 +193,8 @@
         <div class="footer-links">
           <a href="index.html">About</a>
           <a href="2d-games.html">2D Games</a>
-          <a href="3d-games.html">3D Games</a>
-          <a href="board-games.html">Board Games</a>
           <a href="other-work.html">Other Work</a>
+          <a href="100-academics.html">100% Academics</a>
         </div>
       </div>
     </footer>
