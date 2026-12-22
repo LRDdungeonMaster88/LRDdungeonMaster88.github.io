@@ -6,7 +6,7 @@
     <title>Other Work | Daniel Miranda</title>
     <meta
       name="description"
-      content="Additional work and projects by Daniel Miranda."
+      content="Group projects and programming work by Daniel Miranda and 100% Academics."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,15 +46,119 @@
       <div class="page-header">
         <div class="container">
           <h1>Other Work</h1>
+          <p>Projects built outside of TECH 190, including group work with 100% Academics.</p>
         </div>
       </div>
 
       <section class="section" style="padding-top: 0">
         <div class="container">
-          <div class="card">
-            <p style="margin: 0; color: var(--text-muted)">
-              Nothing posted here yet.
-            </p>
+          <article class="card" style="margin-bottom: 1.75rem">
+            <div class="project-head" style="margin-bottom: 0; padding-bottom: 0; border-bottom: 0">
+              <div>
+                <h2 style="margin-bottom: 0.45rem">100% Academics</h2>
+                <p style="margin: 0; color: var(--text-muted); max-width: 64ch">
+                  This is the GitHub group where my friends and I team up to build coding projects,
+                  data models, and sometimes games. Check out our page and give us a follow on
+                  GitHub to keep up with what we make next.
+                </p>
+              </div>
+              <a
+                class="btn btn-primary btn-sm"
+                href="https://github.com/100-Academics"
+                target="_blank"
+                rel="noopener"
+              >
+                Follow 100-Academics on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <div class="section-header">
+            <h2>Selected Projects</h2>
+          </div>
+
+          <div class="grid-3">
+            <article class="card card-link">
+              <div class="project-meta" style="margin-bottom: 0.7rem">
+                <span class="badge badge-accent">Python</span>
+                <span class="badge">Sports Modeling</span>
+              </div>
+              <h3>BANG_BANG</h3>
+              <p>
+                A walk-forward NBA projection model that forecasts team wins and player stats
+                (PTS, REB, AST, STL, BLK) for 1-month to full-season windows. It blends ELO and
+                Net Rating team models with minute-weighted player projections, pulls data from
+                <code>nba_api</code>, and builds a standalone HTML projection board. Tested on the
+                2025&ndash;26 holdout season, the team blend reached 68.1% straight-up accuracy.
+              </p>
+              <div class="project-links">
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://github.com/100-Academics/BANG_BANG"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View Repo &rarr;
+                </a>
+              </div>
+            </article>
+
+            <article class="card card-link">
+              <div class="project-meta" style="margin-bottom: 0.7rem">
+                <span class="badge badge-accent">TypeScript</span>
+                <span class="badge badge-success">Playable</span>
+              </div>
+              <h3>meet-the-ottomans</h3>
+              <p>
+                An AP World History browser game where you play as Bob Jefferson, the last
+                descendant of Sultan Suleiman the Magnificent, traveling back in time to change the
+                past for the Ottoman Empire. It features 21 historical battles and bosses across 7
+                time periods, basic enemy AI, combat, and hidden timeline secrets.
+              </p>
+              <div class="project-links">
+                <a
+                  class="btn btn-primary btn-sm"
+                  href="https://100-academics.github.io/meet-the-ottomans/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Play Game
+                </a>
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://github.com/100-Academics/meet-the-ottomans"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View Repo &rarr;
+                </a>
+              </div>
+            </article>
+
+            <article class="card card-link">
+              <div class="project-meta" style="margin-bottom: 0.7rem">
+                <span class="badge badge-accent">Python</span>
+                <span class="badge">Data Science</span>
+              </div>
+              <h3>Winning-NFL-Fantasy-Model</h3>
+              <p>
+                A weekly NFL fantasy football projection model (ESPN Standard, non-PPR) built on
+                nflverse data. It predicts passing, rushing, and receiving stats with p10&ndash;p90
+                uncertainty bands using leak-free trailing features and
+                <code>HistGradientBoostingRegressor</code> models, ranks D/ST by opponent implied
+                points, and logs live pre-kickoff predictions against FantasyPros consensus rankings.
+              </p>
+              <div class="project-links">
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://github.com/100-Academics/Winning-NFL-Fantasy-Model"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View Repo &rarr;
+                </a>
+              </div>
+            </article>
           </div>
         </div>
       </section>
